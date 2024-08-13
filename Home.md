@@ -1,0 +1,2 @@
+## Textile Printing Process - Screen Printing
+Screen printing, sometimes known as silkscreen printing, is a method involving applying ink through a stencil on a mesh screen. This textile printing process using screen allows for vivid colors and precise designs on various textiles. It’s been around for centuries, evolving from traditional methods to the advanced techniques we see today. [Read more..,](https://sivasriprinting.com/textile-printing-process/)
